@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:8080/api";
+const API_BASE = "https://medicare-backend-h5mw.onrender.com/api";
 
 export async function registerPatientApi(fullName, email, password) {
   const res = await fetch(`${API_BASE}/auth/register`, {
