@@ -83,3 +83,20 @@ body {
   box-shadow: 0 10px 22px rgba(29, 53, 87, 0.32);
   background: linear-gradient(135deg, #152842 0%, #2c4760 100%);
 }
+
+/* Force full edge-to-edge width even in Mobile "Desktop site" mode */
+html, body, #root {
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  overflow-x: hidden !important;
+}
+
+#root > div, .app, .app-container {
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: 100% !important;
+}
