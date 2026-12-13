@@ -98,3 +98,73 @@ a {
 .btn:hover {
   opacity: 0.92;
 }
+
+/* Base full-width protection across all devices */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Tablet Layout (601px - 1024px) */
+@media (max-width: 1024px) {
+  nav, header, .navbar {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 14px 24px !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+  }
+
+  .main-container, .login-container, .hero-section, .auth-wrapper,
+  .dashboard-container, .doctors-grid {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding: 20px !important;
+    gap: 20px !important;
+  }
+
+  .login-card, .signin-card, .hero-card, .doctor-banner {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
+}
+
+/* Phone Layout (up to 600px) */
+@media (max-width: 600px) {
+  nav, header, .navbar {
+    padding: 12px 16px !important;
+    justify-content: space-between !important;
+  }
+
+  .main-container, .login-container, .hero-section, .auth-wrapper,
+  .dashboard-container {
+    padding: 14px !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .login-card, .signin-card, .hero-card, .doctor-banner, .doctor-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 16px 0 !important;
+  }
+
+  input, select, button {
+    font-size: 16px !important;
+  }
+}
